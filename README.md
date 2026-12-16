@@ -10,7 +10,6 @@
 
 - **☁️ Cloud Architecture**: Designing robust AWS solutions
 - **🤖 AI/ML Engineering**: From data pipelines to predictive models  
-- **🔧 Full-Stack Development**: End-to-end application development
 - **📊 Data Engineering**: ETL pipelines and data warehousing
 
 <br>
