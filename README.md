@@ -1,6 +1,6 @@
 # Michael Lin
 
-## 🚀 Solutions Architect | Cloud Builder | AI/Data Practitioner
+## 🚀 Cloud Architect | Solutions Builder | AI/Data Practitioner
 
 
 <br>
