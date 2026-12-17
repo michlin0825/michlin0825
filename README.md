@@ -2,7 +2,6 @@
 
 ## 🚀 Solutions Architect | Cloud Builder | AI/Data Practitioner
 
-> Building scalable cloud solutions and exploring the frontiers of AI/ML 🌟
 
 <br>
 
